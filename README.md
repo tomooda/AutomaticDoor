@@ -5,7 +5,7 @@ The door is closed when standing by, and should automatically open to allow peop
 The system consists of 3 modules: the `Sensor` module that detects human bodies nearby, the `Motor` module that moves the door, and the `AutomaticDoor` module that controls the entire system.
 
 Enjoy!
-
+ 
 ## The `Sensor` module
 
 The `Sensor` module is a stub of real sensors.
@@ -31,13 +31,13 @@ setSensor
 
 ### sandbox
 
-```vienna-exec|module=Sensor&state=no
+```vienna-exec|module=Sensor&diagrams=sequence,state
 detect()
 ```
-```vienna-exec|module=Sensor&state=diff
+```vienna-exec|module=Sensor&prestates=sensor&poststates=sensor&diagrams=sequence,state
 setSensor(true)
 ```
-```vienna-exec|module=Sensor&state=diff
+```vienna-exec|module=Sensor&prestates=sensor&poststates=sensor&diagrams=sequence,state
 setSensor(false)
 ```
 ```vienna-watch|module=Sensor
@@ -47,4 +47,5 @@ sensor
 
 ```vienna-source|module=Sensor
 ```
+
 
